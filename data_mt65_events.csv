@@ -1,0 +1,47 @@
+date,intervention_type,system_es,component_es,system_component_es,downtime_hr,system_en
+2017-11-12,CORRECTIVA,Cabina,A/C,Cabina - A/C,7.0,Cabin
+2017-11-14,CORRECTIVA,Eléctrico,Corte eléctrico,Eléctrico - Corte eléctrico,4.0,Electrical
+2017-11-17,CORRECTIVA,Estructura,Protección de transmisión,Estructura - Protección de transmisión,14.0,Structure
+2017-11-19,CORRECTIVA,Diferencial delantero,Fuga de aceite,Diferencial delantero - Fuga de aceite,5.0,Front Differential
+2017-11-26,CORRECTIVA,Estructura,Tapa superior,Estructura - Tapa superior,12.0,Structure
+2017-11-26,CORRECTIVA,Transmisión,Filtro,Transmisión - Filtro,12.0,Transmission
+2017-12-12,CORRECTIVA,Eléctrico,Corte eléctrico,Eléctrico - Corte eléctrico,14.0,Electrical
+2017-12-14,CORRECTIVA,Estructura,Capó,Estructura - Capó,1.0,Structure
+2017-12-15,CORRECTIVA,Eléctrico,Luces,Eléctrico - Luces,4.0,Electrical
+2017-12-16,CORRECTIVA,Motor,Radiador,Motor - Radiador,1.5,Engine
+2017-12-18,CORRECTIVA,Eléctrico,Luces del tablero,Eléctrico - Luces del tablero,1.0,Electrical
+2017-12-19,CORRECTIVA,Motor,Radiador,Motor - Radiador,3.0,Engine
+2018-01-02,CORRECTIVA,Eléctrico,Fusible,Eléctrico - Fusible,0.27,Electrical
+2018-01-03,CORRECTIVA,Motor,Radiador,Motor - Radiador,1.0,Engine
+2018-01-04,CORRECTIVA,Engrase,Engrase,Engrase - Engrase,0.42,Greasing
+2018-01-05,CORRECTIVA,Freno,Bloque,Freno - Bloque,2.08,Brakes
+2018-01-08,CORRECTIVA,Transmisión,Bomba,Transmisión - Bomba,10.0,Transmission
+2018-01-09,CORRECTIVA,Dirección,Flexible,Dirección - Flexible,1.33,Steering
+2018-01-12,CORRECTIVA,Transmisión,PTO,Transmisión - PTO,0.83,Transmission
+2018-01-16,CORRECTIVA,Transmisión,PTO,Transmisión - PTO,1.5,Transmission
+2018-01-17,CORRECTIVA,Motor,Refrigerante,Motor - Refrigerante,1.0,Engine
+2018-01-26,CORRECTIVA,Estructura,Protección de transmisión,Estructura - Protección de transmisión,31.0,Structure
+2018-01-29,CORRECTIVA,Motor,Refrigerante,Motor - Refrigerante,16.0,Engine
+2018-02-04,CORRECTIVA,Motor,Radiador,Motor - Radiador,2.75,Engine
+2018-02-16,CORRECTIVA,Neumáticos,Neumático pinchado,Neumáticos - Neumático pinchado,4.0,Tires
+2018-02-17,CORRECTIVA,Motor,Depósito de expansión,Motor - Depósito de expansión,4.17,Engine
+2018-02-25,CORRECTIVA,Neumáticos,Neumático pinchado,Neumáticos - Neumático pinchado,1.0,Tires
+2018-02-26,CORRECTIVA,Neumáticos,Neumático pinchado,Neumáticos - Neumático pinchado,10.0,Tires
+2018-02-28,CORRECTIVA,Freno,Estanque,Freno - Estanque,10.0,Brakes
+2018-03-03,CORRECTIVA,Cabina,Puerta,Cabina - Puerta,2.0,Cabin
+2018-03-11,CORRECTIVA,Hidráulico,Ducto de suspensión,Hidráulico - Ducto de suspensión,15.0,Hydraulic
+2018-03-12,CORRECTIVA,Motor,Escape,Motor - Escape,10.0,Engine
+2018-03-26,CORRECTIVA,Cabina,A/C,Cabina - A/C,5.0,Cabin
+2018-03-27,CORRECTIVA,Cabina,A/C,Cabina - A/C,2.0,Cabin
+2018-03-29,CORRECTIVA,Neumáticos,Llanta doblada,Neumáticos - Llanta doblada,16.5,Tires
+2018-04-01,CORRECTIVA,Motor,Refrigerante,Motor - Refrigerante,3.0,Engine
+2018-04-10,CORRECTIVA,Dirección,Pernos cortados,Dirección - Pernos cortados,6.0,Steering
+2018-05-02,CORRECTIVA,Motor,Fuga de aceite motor,Motor - Fuga de aceite motor,3.0,Engine
+2018-05-03,CORRECTIVA,Hidráulico,Cilindro de dirección,Hidráulico - Cilindro de dirección,116.0,Hydraulic
+2018-05-18,CORRECTIVA,Hidráulico,Fuga,Hidráulico - Fuga,7.0,Hydraulic
+2018-05-19,CORRECTIVA,Cabina,Asiento,Cabina - Asiento,4.0,Cabin
+2018-05-21,CORRECTIVA,Motor,Fuga de aceite motor,Motor - Fuga de aceite motor,2.0,Engine
+2018-06-05,CORRECTIVA,Cabina,Asiento,Cabina - Asiento,4.0,Cabin
+2018-06-03,CORRECTIVA,Hidráulico,Suspensión,Hidráulico - Suspensión,112.0,Hydraulic
+2018-06-17,CORRECTIVA,A/C,Condensador,A/C - Condensador,8.0,A/C
+2018-07-03,CORRECTIVA,A/C,Carga,A/C - Carga,2.0,A/C

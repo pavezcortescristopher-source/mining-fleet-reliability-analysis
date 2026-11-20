@@ -1,0 +1,21 @@
+id,failure_mode_en,failure_mode_es,failures,downtime_hr
+1,Saturated Air Filter,Filtro de aire saturado,55,51.8
+2,Low Power (Injection / Intake),Baja potencia (Inyección),32,292.67
+3,Engine Oil Top-Up,Relleno aceite motor,25,74.0
+4,Exhaust / Manifold Fault,Problema de escape / Múltiple,22,154.65
+5,Starter Motor / Cranking,Motor de partida / Arranque,16,149.1
+6,Fuel Line Leak,Fuga línea de combustible,7,50.34
+7,High Engine Temperature,Alta temperatura motor,4,50.04
+8,Unplanned Engine Shutdown,Detención imprevista motor,4,4.14
+9,Active ECM Fault Code,Código activo ECM motor,2,23.94
+10,Fuel Tank Repair,Estanque de combustible,1,41.46
+11,Water Separator Leak,Filtración decantador agua,1,0.01
+12,Smoke in Radiator,Humo en radiador,1,10.36
+13,Engine Temp Sensor,Sensor temperatura motor,1,3.42
+14,Oil Filler Cap,Tapa llenado de aceite,1,1.94
+15,Intake Duct,Ducto admisión motor,1,2.33
+16,Charging Alternator,Alternador de carga,1,8.13
+17,Particulate Ingress,Entrada material particulado,1,11.66
+18,Turbocharger Failure,Falla turbocompresor,1,16.24
+19,Engine Cover Bolts,Pernos tapa de motor,1,1.12
+20,ECM Electronic Calibration,Calibración electrónica ECM,1,1.57

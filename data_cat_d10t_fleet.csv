@@ -1,0 +1,14 @@
+id,code,subsystem_en,subsystem_es,failures_2CAM1001,failures_2CAM1002,failures_2CAM1003,failures,downtime_hr
+1,SMO,Engine (C27 ACERT),Motor,69,60,49,178,948.92
+2,SHI,Hydraulic System,Sistema hidráulico,58,53,57,168,1179.51
+3,SEL,Electrical System,Sistema eléctrico,46,45,36,127,620.42
+4,GET,Ground Engaging Tools (GET),Herramientas corte (GET),27,23,15,65,225.71
+5,SEN,Cooling System (AMOCS),Sistema de enfriamiento,13,32,22,67,844.51
+6,STP,Powertrain,Tren de potencia,10,19,8,37,348.93
+7,SCA,Cabin,Cabina,10,8,15,33,229.5
+8,SAC,Air Conditioning,Aire acondicionado,8,5,7,20,53.9
+9,SRO,Undercarriage (Tracks),Rodado (Orugas),7,6,13,26,421.23
+10,SES,Chassis & Structure,Estructura y chasis,5,6,7,18,371.09
+11,AOP,Operational Accident,Accidente operacional,4,3,2,9,440.16
+12,SLU,Greasing & Lubrication,Engrase y lubricación,4,2,1,7,3.07
+13,SFR,Braking System,Frenos,1,0,0,1,2.23

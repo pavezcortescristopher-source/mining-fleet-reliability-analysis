@@ -1,0 +1,15 @@
+id,system_en,system_es,failures,downtime_hr
+1,ECM,ECM,6,6.8
+2,Cooling,Refrigeración,10,255.0
+3,Starting,Arranque,8,85.0
+4,Implements,Implementos,28,32.3
+5,Control,Control,16,51.0
+6,Lighting,Iluminación,16,17.0
+7,Hydraulic,Hidráulico,8,272.0
+8,Greasing,Engrase,4,136.0
+9,Others,Otros,6,8.5
+10,Lubrication,Lubricación,24,68.0
+11,Electrical,Eléctrico,6,93.5
+12,Engine,Motor,30,54.4
+13,Structural,Estructural,16,34.0
+14,Traction,Tracción,3,170.0
