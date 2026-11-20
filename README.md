@@ -38,8 +38,8 @@ This repository automates and consolidates reliability and maintenance engineeri
 | **Mean Time to Repair (MTTR)** | **7.53 h** | 0.63 mining shifts per unplanned failure |
 | **Gross MTBF** (`TBF = 20,590.82 h`) | **27.24 h** | 2.27 shifts of continuous operation between failures |
 | **Net Operational MTBF** (`TBF_net = 19,549.22 h`) | **25.86 h** | 2.15 shifts (discounting 1,041.60 h scheduled PM) |
-| **Inherent Availability ($A$)** | **78.35%** | Corrective downtime unavailability $Q = 21.65\%$ |
-| **Operational Availability ($A_{	ext{op}}$)** | **74.39%** | Including both corrective and scheduled PM downtime |
+| **Inherent Availability (A)** | **78.35%** | Corrective downtime unavailability Q = 21.65% |
+| **Operational Availability (A_op)** | **74.39%** | Including both corrective and scheduled PM downtime |
 
 ### Pareto ABC & Log-Log Jack-Knife Analysis (13 Subsystems)
 Six Class-A subsystems account for **78.3%** of total corrective downtime (`SHI`, `SMO`, `SEN`, `SEL`, `AOP`, `SRO`). Crossing reliability (failure frequency) against maintainability (MTTR) isolates **Cooling System (`SEN`)** as the sole fleet-level **Acute & Chronic** bottleneck exceeding both the 80% (`384.8 h`) and 90% (`240.6 h`) iso-availability boundaries.
@@ -51,12 +51,12 @@ Six Class-A subsystems account for **78.3%** of total corrective downtime (`SHI`
 ## 2. C27 ACERT Engine Deep Dive & Availability Improvement Scenarios
 
 Drilling into the highest-frequency subsystem (**Engine `SMO`**: 178 failures, 948.92 h) reveals two distinct engineering levers:
-* **Preventing Chronic Shift Interruptions:** Saturated air filters (**55 unplanned stops** + 70 scheduled changes, linked to open-pit dust and premature filter blowing) and oil top-ups (**25 stops**) represent **44.9%** of engine interruptions and can be shifted to condition-based restriction checks during 12-hour shift handovers.
-* **Compressing Acute/Chronic MTTR via Critical Spares:** Maintaining minimum monthly warehouse stock for **Cooling (`SEN`)**, **Low Power / Injection**, **Exhaust Manifold**, and **24V Starter Motors** reduces waiting-for-parts delays toward mean repair times.
+- **Preventing Chronic Shift Interruptions:** Saturated air filters (**55 unplanned stops** + 70 scheduled changes, linked to open-pit dust and premature filter blowing) and oil top-ups (**25 stops**) represent **44.9%** of engine interruptions and can be shifted to condition-based restriction checks during 12-hour shift handovers.
+- **Compressing Acute/Chronic MTTR via Critical Spares:** Maintaining minimum monthly warehouse stock for **Cooling (`SEN`)**, **Low Power / Injection**, **Exhaust Manifold**, and **24V Starter Motors** reduces waiting-for-parts delays toward mean repair times.
 
 ![C27 ACERT Engine Jack-Knife and Fleet Availability Scenarios](./fig2_d10t_engine_and_scenarios.png)
 
-| Evaluated Scenario | Stops Avoided | Downtime Saved | Remaining Failures | New MTTR | New MTBF | Inherent Availability ($A$) | Operational Availability ($A_{	ext{op}}$) |
+| Evaluated Scenario | Stops Avoided | Downtime Saved | Remaining Failures | New MTTR | New MTBF | Inherent Availability (A) | Operational Availability (A_op) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | **0. Base Case (Actual 2013)** | 0 | 0.0 h/yr | 756 | 7.53 h | 27.24 h | **78.35%** | **74.39%** |
 | **1. Conservative (50% Impact)** | 40 | 344.7 h/yr | 716 | 7.46 h | 29.24 h | **79.66%** | **75.70%** |
@@ -64,7 +64,7 @@ Drilling into the highest-frequency subsystem (**Engine `SMO`**: 178 failures, 9
 
 ### Critical Spares Warehouse Sizing (12 Priority Groups — 3-Unit Fleet)
 
-Stocking rule: $	ext{Min Warehouse Stock} = \lceil 	ext{Annual Fleet Usage} / 12 ceil + 1	ext{ safety unit}$.
+Stocking rule: `Min Warehouse Stock = ceil(Annual Fleet Usage / 12) + 1 safety unit`.
 
 | Rank | Critical Spare Group (Subsystem) | Jack-Knife / Pareto Driver | Annual Fleet | Monthly Avg | Min. Monthly Stock |
 |---:|---|---|---:|---:|---:|
@@ -93,8 +93,8 @@ Maintenance policies are mapped directly to Jack-Knife quadrants and ABC classes
 
 ## 4. Cross-Equipment Benchmark: MT-65 Haul Truck & CAT 390 F Excavator
 
-* **MT-65 Mining Truck (Component Level):** Just **2 acute hydraulic failures**—Steering Cylinder (`116.0 h`) and Suspension (`112.0 h`)—account for **46%** of total fleet downtime, while Transmission Guard (`2 failures, 45.0 h`) is the sole Acute & Chronic component.
-* **CAT 390 F Excavator (System Level):** Six acute systems (**Hydraulic, Cooling, Traction, Greasing, Electrical, Starting**) represent only **22%** of failure events yet drive **79%** of total downtime (`1,011.5 h` out of `1,283.5 h`).
+- **MT-65 Mining Truck (Component Level):** Just **2 acute hydraulic failures**—Steering Cylinder (`116.0 h`) and Suspension (`112.0 h`)—account for **46%** of total fleet downtime, while Transmission Guard (`2 failures, 45.0 h`) is the sole Acute & Chronic component.
+- **CAT 390 F Excavator (System Level):** Six acute systems (**Hydraulic, Cooling, Traction, Greasing, Electrical, Starting**) represent only **22%** of failure events yet drive **79%** of total downtime (`1,011.5 h` out of `1,283.5 h`).
 
 ![MT-65 Components and CAT 390 F Systems Jack-Knife Benchmark](./fig3_mt65_and_cat390f_comparison.png)
 
@@ -109,22 +109,22 @@ python mining_fleet_reliability.py
 ```
 
 ### Files Included
-* **Analytics Script:** [`mining_fleet_reliability.py`](./mining_fleet_reliability.py) — Reusable Python engine computing KPIs, Pareto ABC, Jack-Knife coordinates, linear-regression iso-availability cutoffs, spares sizing, scenarios, and all three figures.
-* **Clean Datasets (CSV):**
-  * [`data_cat_d10t_fleet.csv`](./data_cat_d10t_fleet.csv) — 3 × CAT D10T annual failures & downtime (13 subsystems).
-  * [`data_cat_d10t_engine_modes.csv`](./data_cat_d10t_engine_modes.csv) — C27 ACERT engine breakdown (20 failure modes).
-  * [`data_mt65_events.csv`](./data_mt65_events.csv) — MT-65 raw corrective maintenance event log (46 events).
-  * [`data_cat_390f_systems.csv`](./data_cat_390f_systems.csv) — CAT 390 F failure & downtime summary (14 systems).
-* **Full Technical Reports (Spanish, USACH):**
-  * [`Report_CAT_D10T_Reliability_PEP1.pdf`](./Report_CAT_D10T_Reliability_PEP1.pdf) — Complete 27-page Asset Management report (CAT D10T fleet).
-  * [`Report_MT65_Pareto_JackKnife.pdf`](./Report_MT65_Pareto_JackKnife.pdf) — Complete 18-page Pareto & Jack-Knife component prioritization report (MT-65 truck).
+- **Analytics Script:** [`mining_fleet_reliability.py`](./mining_fleet_reliability.py) — Reusable Python engine computing KPIs, Pareto ABC, Jack-Knife coordinates, linear-regression iso-availability cutoffs, spares sizing, scenarios, and all three figures.
+- **Clean Datasets (CSV):**
+  - [`data_cat_d10t_fleet.csv`](./data_cat_d10t_fleet.csv) — 3 × CAT D10T annual failures & downtime (13 subsystems).
+  - [`data_cat_d10t_engine_modes.csv`](./data_cat_d10t_engine_modes.csv) — C27 ACERT engine breakdown (20 failure modes).
+  - [`data_mt65_events.csv`](./data_mt65_events.csv) — MT-65 raw corrective maintenance event log (46 events).
+  - [`data_cat_390f_systems.csv`](./data_cat_390f_systems.csv) — CAT 390 F failure & downtime summary (14 systems).
+- **Full Technical Reports (Spanish, USACH):**
+  - [`Report_CAT_D10T_Reliability_PEP1.pdf`](./Report_CAT_D10T_Reliability_PEP1.pdf) — Complete 27-page Asset Management report (CAT D10T fleet).
+  - [`Report_MT65_Pareto_JackKnife.pdf`](./Report_MT65_Pareto_JackKnife.pdf) — Complete 18-page Pareto & Jack-Knife component prioritization report (MT-65 truck).
 
 ---
 
 ## Author & Data Attribution
 
-* **Author:** Cristopher Pavez Cortés — Civil Mechanical Engineering Student, **Universidad de Santiago de Chile (USACH)**.
-* **Data Sources & Academic Transparency:**
-  * CAT D10T fleet failure dataset (Minera Mantoverde, 2013): *Jara Cárdenas, A. (2014), "Estudio de mantenimiento basado en la confiabilidad acorde al sistema Asset Management aplicado a la flota de Bulldozer CAT D10T, Minera Anglo American Operación Mantoverde", Universidad del Bío-Bío.* Technical specifications referenced from *CAT / Finning Chile (2008)*.
-  * MT-65 and CAT 390 F datasets: Academic reliability engineering exercises (*Gestión de Activos — DIMEC, USACH, 2026*).
-  * All Python analytics, visualizations, scenario modeling, critical spares sizing, and architectural/workflow diagrams were developed individually by the author.
+- **Author:** Cristopher Pavez Cortés — Civil Mechanical Engineering Student, **Universidad de Santiago de Chile (USACH)**.
+- **Data Sources & Academic Transparency:**
+  - CAT D10T fleet failure dataset (Minera Mantoverde, 2013): *Jara Cárdenas, A. (2014), "Estudio de mantenimiento basado en la confiabilidad acorde al sistema Asset Management aplicado a la flota de Bulldozer CAT D10T, Minera Anglo American Operación Mantoverde", Universidad del Bío-Bío.* Technical specifications referenced from *CAT / Finning Chile (2008)*.
+  - MT-65 and CAT 390 F datasets: Academic reliability engineering exercises (*Gestión de Activos — DIMEC, USACH, 2026*).
+  - All Python analytics, visualizations, scenario modeling, critical spares sizing, and architectural/workflow diagrams were developed individually by the author.
